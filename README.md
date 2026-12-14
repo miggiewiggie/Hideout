@@ -1,6 +1,6 @@
 <div align="center">
 
-# Deadlock Mod Man & Replay Hub
+# HIDEOUT - Deadlock Mod Man & Replay Hub
 
 **One app for your Deadlock mods, replays and extras.**
 
