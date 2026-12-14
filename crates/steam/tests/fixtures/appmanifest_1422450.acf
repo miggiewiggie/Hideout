@@ -1,0 +1,55 @@
+"AppState"
+{
+	"appid"		"1422450"
+	"Universe"		"1"
+	"LauncherPath"		"D:\\Steam\\steam.exe"
+	"name"		"Deadlock"
+	"StateFlags"		"4"
+	"installdir"		"Deadlock"
+	"LastUpdated"		"1797055747"
+	"LastPlayed"		"1797215838"
+	"SizeOnDisk"		"39368005050"
+	"StagingSize"		"0"
+	"buildid"		"27334807"
+	"LastOwner"		"42069671234"
+	"DownloadType"		"1"
+	"UpdateResult"		"0"
+	"BytesToDownload"		"1989600"
+	"BytesDownloaded"		"1989600"
+	"BytesToStage"		"76199324"
+	"BytesStaged"		"76199324"
+	"TargetBuildID"		"27334807"
+	"AutoUpdateBehavior"		"0"
+	"AllowOtherDownloadsWhileRunning"		"0"
+	"ScheduledAutoUpdate"		"0"
+	"InstalledDepots"
+	{
+		"1422451"
+		{
+			"manifest"		"2454236862519780123"
+			"size"		"468926571"
+		}
+		"1422452"
+		{
+			"manifest"		"6710630114592030012"
+			"size"		"726455159"
+		}
+		"1422456"
+		{
+			"manifest"		"1374172348917426071"
+			"size"		"38172623320"
+		}
+	}
+	"SharedDepots"
+	{
+		"228989"		"228980"
+	}
+	"UserConfig"
+	{
+		"language"		"english"
+	}
+	"MountedConfig"
+	{
+		"language"		"english"
+	}
+}
