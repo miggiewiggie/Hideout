@@ -1,8 +1,12 @@
 //! M1 Steam Detector.
 
+mod locator;
+mod registry;
 mod vdf;
 
 use std::path::PathBuf;
+
+pub use locator::FsLocator;
 
 use hub_core::steam::{SteamError, SteamId64, SteamUser};
 

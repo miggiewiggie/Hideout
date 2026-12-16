@@ -1,4 +1,4 @@
 [workspace]
 resolver = "3"
-members = ["crates/core", "crates/steam"]
+members = ["crates/core", "crates/lifecycle", "crates/steam"]
 
