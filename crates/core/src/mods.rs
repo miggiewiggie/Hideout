@@ -168,14 +168,13 @@ pub struct ModUpdate {
 }
 
 /// What `gameinfo.gi` looks like to us right now.
+/// Both can be true: we can sit alongside another manager and warn about it.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
-pub enum PatchStatus {
-    /// None of our lines, none of another manager's.
-    Vanilla,
-    /// Our lines are present.
-    Patched,
-    /// Another manager's markers are present. We warn and leave them alone.
-    OtherManager,
+pub struct PatchStatus {
+    /// Our marked lines are present.
+    pub ours: bool,
+    /// Another manager's markers are present. We warn and leave its lines alone.
+    pub other_manager: bool,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]

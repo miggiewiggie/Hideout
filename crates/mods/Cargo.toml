@@ -5,3 +5,5 @@ edition = "2024"
 
 [dependencies]
 hub-core = { path = "../core" }
+sha2 = "0.11"
+zip = { version = "9", default-features = false, features = ["deflate"] }
