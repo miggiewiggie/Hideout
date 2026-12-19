@@ -245,6 +245,8 @@ pub enum ModError {
     NoVpkInArchive,
     InvalidVpk,
     TooManyMods,
+    /// A file we did not create is where one of ours needs to go.
+    ForeignFile(PathBuf),
     GameInfoMissing,
     GameInfoMalformed,
     Lifecycle(LifecycleError),
@@ -264,6 +266,7 @@ impl fmt::Display for ModError {
             Self::NoVpkInArchive => write!(f, "no .vpk file was found in the archive"),
             Self::InvalidVpk => write!(f, "the .vpk file is not valid"),
             Self::TooManyMods => write!(f, "at most {MAX_ENABLED_MODS} mods can be enabled"),
+            Self::ForeignFile(p) => write!(f, "another file is in the way: {}", p.display()),
             Self::GameInfoMissing => write!(f, "gameinfo.gi was not found"),
             Self::GameInfoMalformed => write!(f, "could not find SearchPaths in gameinfo.gi"),
             Self::Lifecycle(e) => write!(f, "{e}"),
